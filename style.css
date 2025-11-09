@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(img/um-fundo-com-numeros-coloridos-de-varios-tamanhos-como-padrao_49459-787.avif);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    
+}
+h1{
+    text-align: center;
+    font-size: 2.5em;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 30px;
+}
+input {
+    margin: 5px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+#res {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #000;
+    font-size: 1em;
+}
+.borda {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 3px solid #b26bff;
+    box-shadow: 0 0 20px rgba(178, 107, 255, 0.5);
+}
+
